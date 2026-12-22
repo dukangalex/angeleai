@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070818">
 <title>AngelaMihomo · 星辰大海</title>
 <meta name="description" content="AngelaMihomo — 隐私优先、内核能力全显式的全平台代理客户端。真链式代理，十二星座主题，四平台同步。">
 <style>
@@ -196,6 +197,115 @@
     .u435-x:hover{background:var(--ux-surface-2);color:var(--ux-ink)}
     .u450-top:hover{transform:translateY(-2px)}
   }
+
+  /* ===== Apple 系改版（2026-12-22）：大标题、留白、毛玻璃、系统字体 ===== */
+  :root{
+    --bg:#05060f; --bg2:#0b0e22; --card:#14152a;
+    --line:rgba(255,255,255,.09); --txt:#f5f5f7; --dim:#a1a1a6;
+    --acc:#8f7bff; --acc2:#ffb35c; --good:#57d9a3;
+    --ux-surface:#171832; --ux-surface-2:rgba(255,255,255,.07);
+    --ux-ink-3:#8e8e93; --ux-line-2:rgba(255,255,255,.16);
+  }
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Helvetica Neue","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;line-height:1.55;letter-spacing:.01em}
+  .stars{background:
+    radial-gradient(1.5px 1.5px at 12% 22%, rgba(255,255,255,.8) 50%, transparent 51%),
+    radial-gradient(1px 1px at 32% 68%, rgba(207,212,255,.7) 50%, transparent 51%),
+    radial-gradient(1.8px 1.8px at 54% 14%, rgba(255,255,255,.8) 50%, transparent 51%),
+    radial-gradient(1px 1px at 71% 42%, rgba(255,225,176,.7) 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 86% 18%, rgba(255,255,255,.7) 50%, transparent 51%),
+    radial-gradient(1px 1px at 93% 63%, rgba(207,212,255,.6) 50%, transparent 51%),
+    radial-gradient(900px 520px at 50% -8%, rgba(110,86,232,.28), transparent 65%),
+    radial-gradient(700px 420px at 85% 30%, rgba(255,179,92,.07), transparent 60%),
+    linear-gradient(180deg,#070818 0%,var(--bg) 42%,#04050c 100%)}
+  .wrap{max-width:1024px;padding:0 24px}
+
+  /* 毛玻璃导航 */
+  header{position:sticky;top:0;z-index:50;margin:0 -24px;padding:14px 24px;
+    background:rgba(7,8,24,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+    border-bottom:1px solid rgba(255,255,255,.08)}
+  .brand{font-size:17px;font-weight:600;letter-spacing:-.01em}
+  .lang{display:flex;gap:2px;padding:2px;border-radius:999px;background:rgba(255,255,255,.08)}
+  .lang button{border:0;border-radius:999px;padding:5px 14px;font-size:13px;font-weight:500;color:var(--dim);transition:background .25s,color .25s}
+  .lang button.on{background:#f5f5f7;color:#0b0e22}
+
+  /* Hero */
+  .hero{padding:110px 0 70px}
+  .hero .arrow{font-size:40px;line-height:1;background:linear-gradient(135deg,var(--acc),var(--acc2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero h1{font-size:clamp(52px,9vw,88px);font-weight:700;letter-spacing:-.025em;line-height:1.05;margin:18px 0 14px}
+  .hero h1 span{background:linear-gradient(100deg,#ffb35c,#ff8a5c);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .sub{font-size:clamp(19px,2.6vw,24px);line-height:1.45;color:var(--dim);max-width:680px;font-weight:500;letter-spacing:-.01em}
+  .hero .theme{margin-top:20px;font-size:13px;letter-spacing:.42em;text-indent:.42em;color:#7d7d88;font-weight:600}
+  .cta{margin:38px 0 0;gap:12px}
+  .btn{padding:13px 28px;border-radius:980px;font-size:16px;font-weight:500;letter-spacing:-.01em;transition:transform .2s,background .25s,border-color .25s}
+  .btn:active{transform:scale(.97)}
+  .btn.p{background:#6e56e8;color:#fff}
+  .btn.p:hover{background:#7d66f0}
+  .btn.g{border:1px solid rgba(255,255,255,.22);background:transparent;color:var(--txt)}
+  .btn.g:hover{border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.05)}
+  .plats{margin-top:22px;font-size:14px;color:#7d7d88}
+
+  /* 章节 */
+  section{padding:76px 0 10px;scroll-margin-top:70px}
+  h2{font-size:clamp(32px,5vw,48px);font-weight:700;letter-spacing:-.022em;line-height:1.12;margin-bottom:14px}
+  h2 .en{font-size:13px;font-weight:700;letter-spacing:.24em;color:var(--acc);margin-bottom:12px}
+  .lead{font-size:19px;line-height:1.55;color:var(--dim);max-width:760px;font-weight:500}
+  .grid{gap:18px;margin-top:36px}
+  .card{background:var(--card);border:0;border-radius:22px;padding:30px 28px;transition:transform .3s,background .3s}
+  .card:hover{transform:translateY(-3px);background:#191a36}
+  .card h3{font-size:20px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+  .card h3 i{color:var(--acc2)}
+  .card p{font-size:15.5px;line-height:1.62;color:var(--dim)}
+
+  .privacy{border:0;border-radius:26px;padding:36px 34px;margin-top:32px;
+    background:linear-gradient(130deg,rgba(87,217,163,.12),rgba(110,86,232,.14) 60%,rgba(255,179,92,.08))}
+  .privacy li{font-size:16.5px;line-height:1.6;padding:7px 0;color:#d6d6dc}
+  .privacy li b{color:var(--good);font-weight:600}
+
+  /* 下载组件 / FAQ */
+  .u393{border-radius:26px;margin-top:36px;padding:34px 22px 30px;background:var(--card);box-shadow:none}
+  .u393-tp h3{font-size:24px;font-weight:700;letter-spacing:-.02em}
+  .u393-dl{border-radius:980px;background:#6e56e8;color:#fff}
+  .u393-dl.is-ok{background:var(--good);color:#06251a}
+  .u424{margin-top:36px}
+  .u424-ls{border-radius:24px;padding:8px;background:var(--card);box-shadow:none;max-width:820px}
+  .u424-q{font-size:16.5px;font-weight:600;min-height:56px;padding:10px 12px 10px 18px}
+  .u424-a p{font-size:15px;line-height:1.65;padding:0 52px 18px 18px}
+
+  /* 使用指南 / 排错 */
+  .gsteps{margin-top:36px}
+  .gsteps::before{left:21px;background:linear-gradient(180deg,rgba(143,123,255,.55),rgba(143,123,255,.08))}
+  .gstep{padding:0 0 18px 64px}
+  .gstep .num{width:44px;height:44px;font-size:18px;background:#6e56e8;box-shadow:0 0 0 6px var(--bg)}
+  .gstep .body{background:var(--card);border:0;border-radius:22px;padding:24px 26px 18px}
+  .gstep h3{font-size:19px;font-weight:600;letter-spacing:-.015em;margin-bottom:10px}
+  .gstep p{font-size:15.5px;line-height:1.65;padding:4px 0}
+  .gstep .gloss{background:rgba(143,123,255,.12);border-radius:14px;padding:12px 16px;margin-bottom:12px}
+  .tgrid{gap:18px;margin-top:36px}
+  .tcard{background:var(--card);border:0;border-radius:22px;padding:26px 26px 20px}
+  .tcard h3{font-size:17px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+  .tcard ol{font-size:15px;line-height:1.62}
+  .bridge{margin-top:28px;font-size:16px}
+  .bridge a{color:#a48fff}
+
+  footer{border-top:1px solid rgba(255,255,255,.08);margin-top:90px;padding:34px 0 48px;font-size:13px;color:#7d7d88;line-height:1.7}
+  footer a{color:#a48fff}
+
+  .u435-t{border-radius:20px;background:rgba(23,24,50,.92);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px)}
+  .u450-top{background:rgba(23,24,50,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+
+  @media (max-width:560px){
+    .wrap{padding:0 20px}
+    header{margin:0 -20px;padding:12px 20px}
+    .hero{padding:72px 0 52px}
+    section{padding:56px 0 8px}
+    .cta .btn{flex:1 1 auto;text-align:center;padding:13px 18px}
+    .card,.tcard{padding:24px 22px}
+    .privacy{padding:28px 24px}
+    .gstep{padding-left:56px}
+    .gstep .body{padding:20px 20px 14px}
+  }
 </style>
 </head>
 <body>
@@ -220,7 +330,6 @@
         <a class="btn p" data-dl href="https://github.com/dukangalex/AngelaMihomo/releases/latest">下载最新版</a>
         <a class="btn g" href="https://github.com/dukangalex/AngelaMihomo">GitHub 仓库</a>
         <a class="btn g" href="#guide">使用指南</a>
-        <a class="btn g" href="https://github.com/dukangalex/AngelaMihomo">GitHub 仓库</a>
       </div>
       <p class="plats">Android · Linux · macOS · Windows — 一个版本，一套功能，同步发布</p>
     </div>
@@ -377,7 +486,6 @@
         <a class="btn p" data-dl href="https://github.com/dukangalex/AngelaMihomo/releases/latest">Download the latest release</a>
         <a class="btn g" href="https://github.com/dukangalex/AngelaMihomo">GitHub repository</a>
         <a class="btn g" href="#guide-en">User Guide</a>
-        <a class="btn g" href="https://github.com/dukangalex/AngelaMihomo">GitHub repository</a>
       </div>
       <p class="plats">Android · Linux · macOS · Windows — one version, one feature set, released together</p>
     </div>
